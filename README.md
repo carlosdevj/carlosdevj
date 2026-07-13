@@ -23,7 +23,7 @@ I am interested in designing maintainable APIs, organizing business rules and bu
 
 ### Kairus
 
-An original personal finance platform focused on organization, financial awareness and active user participation. Currently under development.
+An original personal finance and project management platform currently under development. The source code remains private while the product is being built.
 
 ### [Gallery Plus](https://github.com/carlosdevj/gallery-plus)
 
