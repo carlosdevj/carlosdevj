@@ -1,47 +1,57 @@
 # Carlos Gabriel de Morais Leal
 
-### Backend-focused Software Developer
+**Full Stack Software Developer · IT Analyst**
 
-Backend developer from Brazil working primarily with **TypeScript, Node.js, Fastify and PostgreSQL**.
+> 🌐 **Portfolio:** **[carlosdevj.github.io](https://carlosdevj.github.io/)** · [Repository](https://github.com/carlosdevj/carlosdevj.github.io)
 
-I am interested in designing maintainable APIs, organizing business rules and building practical products that solve real problems.
+Full Stack Developer and IT Analyst at **Norte Tech Comercios e Serviços LTDA** (Boa Vista, Roraima, Brazil), with 3.5+ years of experience in IT combining web software engineering, system architecture, and hands-on technical support. Currently pursuing a **B.Tech in Systems Analysis and Development (TADS)** at **IFRR**.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+## Developed Systems
 
-## Currently
+### [Professional Portfolio](https://carlosdevj.github.io/) · [Source](https://github.com/carlosdevj/carlosdevj.github.io)
+Static web portfolio hosted on **GitHub Pages**, built with zero frameworks focusing on performance, accessibility, custom **Obsidian & Paper Minimal** design system (Dark/Light themes), bilingual **PT/EN** support, and responsive timelines.
+`HTML5` · `CSS3` · `JavaScript` · `GitHub Pages`
 
-- Studying Systems Analysis and Development
-- Developing **Kairus**, a personal finance and project management platform
-- Improving my backend architecture and automated testing skills
-- Preparing my professional profile for international opportunities
+### Stock RRE
+*In production · 2025 · Corporate system · Web*  
+Inventory and asset management system for controlling materials, equipment, purchases, suppliers, and stock movements with full asset traceability.  
+`TypeScript` · `Node.js` · `Express` · `React` · `PostgreSQL` · `Tailwind CSS` · `Knex.js` · `Zod`  
+*(Private repository — sanitized public release planned)*
 
-## Projects
+### Inspector
+*In production · 2026 · Corporate system · Web / PWA*  
+Workplace health and safety inspection platform featuring digital checklists, photo evidence, digital signatures, PDF reports, and offline-first sync.  
+`TypeScript` · `Node.js` · `Express` · `React` · `PostgreSQL` · `PWA` · `Dexie.js` · `Playwright` · `Docker`  
+*(Private repository — sanitized public release planned)*
 
 ### Kairus
+*In testing · 2026 to present · Own product & academic project · Web & Mobile*  
+Personal finance platform (`kairus.com.br`) for tracking income, expenses, accounts, credit cards, debts, recurring bills, and goals. My scope covers Web Full Stack, architecture, APIs, PostgreSQL schema, business rules, and testing (Mobile app built with React Native & Expo by Eric Freitas Sampaio).  
+`TypeScript` · `Node.js` · `Fastify` · `React` · `TanStack Start` · `PostgreSQL` · `Drizzle ORM` · `Tailwind CSS` · `Docker`  
+*(Private repository)*
 
-An original personal finance and project management platform currently under development. The source code remains private while the product is being built.
+### Trilha
+*Working MVP · 2026 · Personal project · Local web*  
+Local-first project logbook without login for tracking dated modules, Gantt schedule, tasks, milestones, requirements, bugs, demands, releases, journal, history, and reports in PDF, Markdown, CSV, and JSON.  
+`TypeScript` · `React` · `Vite` · `React Router` · `Fastify` · `Zod` · `SQLite` · `Drizzle ORM` · `pdfmake` · `Docker`  
+*(GitHub release planned)*
 
-### [Gallery Plus](https://github.com/carlosdevj/gallery-plus)
+## Study Projects
 
-A full-stack image gallery developed during my Rocketseat studies using React, TypeScript and Fastify.
+- **[Gallery Plus](https://github.com/carlosdevj/gallery-plus)** *(2025 · Full Stack — Rocketseat)* — Image and album organization app with upload, search, and file management (`React`, `TypeScript`, `Fastify`, `Vite`, `Tailwind CSS`, `TanStack Query`, `Zod`).
+- **[Bookstore API](https://github.com/carlosdevj/bookstore-api)** *(2025 · Backend — Alura)* — REST API for books and authors management with CRUD, filters, pagination, and error handling (`JavaScript`, `Node.js`, `Express`, `MongoDB`, `Mongoose`).
+- **[Relógio Digital](https://github.com/carlosdevj/relogioDigital)** *(2024 · Web Fundamentals)* — DOM manipulation and real-time clock exercise (`HTML5`, `CSS3`, `JavaScript`) · [Live](https://carlosdevj.github.io/relogioDigital/).
+- **Calculadora IMC** *(2024 · Web Fundamentals · Private)* — BMI calculation and classification exercise (`HTML5`, `CSS3`, `JavaScript`).
 
-### [Bookstore API](https://github.com/carlosdevj/bookstore-api)
+## Core Stack
 
-A REST API for books and authors developed during my Alura backend studies with Node.js, Express, MongoDB and Mongoose.
-
-## Core technologies
-
-- **Backend:** TypeScript, Node.js, Fastify, Express
-- **Databases:** PostgreSQL, MongoDB
-- **Frontend:** React, Tailwind CSS
-- **Tools:** Git, GitHub, Drizzle ORM, Zod
+- **Core:** TypeScript, JavaScript, Node.js, React, Fastify, Express, PostgreSQL, Docker, Git
+- **Frameworks, Testing & Data:** HTML5, CSS3, SQL, TanStack Start, Tailwind CSS, Jest, Vitest, Playwright, MongoDB, SQLite, IndexedDB, PWA (Workbox)
+- **Libraries & Tooling:** Drizzle ORM, Knex.js, Sequelize, Mongoose, Zod, TanStack Query, React Hook Form, React Router, Radix UI, Axios, Socket.IO, Dexie.js, Vite, pnpm, Turborepo, Swagger/OpenAPI
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/carlos-gabriel-de-morais-leal-460447359/)
-- Email: `carlos.gabrieldevj@gmail.com`
-- Location: Boa Vista, Brazil
+- **Portfolio:** [carlosdevj.github.io](https://carlosdevj.github.io/)
+- **LinkedIn:** [Carlos Gabriel de Morais Leal](https://www.linkedin.com/in/carlos-gabriel-de-morais-leal-460447359/)
+- **Email:** `carlos.gabrieldevj@gmail.com`
+- **Location:** Boa Vista, Roraima, Brazil
