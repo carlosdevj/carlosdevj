@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>carlos@dev ~ Backend Developer</title>
+<meta name="description" content="Portfolio of Carlos Gabriel de Morais Leal, backend-focused software developer working with TypeScript, Node.js, Fastify and PostgreSQL.">
+<meta property="og:title" content="Carlos Gabriel · Backend Developer">
+<meta property="og:description" content="Backend-focused developer from Brazil: TypeScript, Node.js, Fastify and PostgreSQL.">
+<meta property="og:image" content="https://github.com/carlosdevj.png">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0f14'/><text x='5' y='22' font-family='monospace' font-size='16' fill='%2339d98a'>&gt;_</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0f14; --panel: #11161d; --bar: #171d26; --border: #232b36;
+    --text: #d6dde6; --muted: #7d8896; --green: #39d98a; --cyan: #5ccfe6;
+    --yellow: #ffd580; --pink: #f28fad; --purple: #c3a6ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg); color: var(--text);
+    font: 15px/1.7 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    background-image: radial-gradient(circle at 20% 0%, rgba(57,217,138,.06), transparent 40%),
+                      radial-gradient(circle at 90% 30%, rgba(92,207,230,.05), transparent 40%);
+    min-height: 100vh; padding: 32px 16px 48px;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: var(--yellow); font-weight: 500; }
+
+  .term { max-width: 880px; margin: 0 auto; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+  .bar { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--bar); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 5; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .dot.r { background: #ff5f56; } .dot.y { background: #ffbd2e; } .dot.g { background: #27c93f; }
+  .bar .title { flex: 1; text-align: center; color: var(--muted); font-size: 13px; }
+  .bar nav { display: flex; gap: 14px; font-size: 13px; }
+  .bar nav a { color: var(--muted); }
+  .bar nav a:hover { color: var(--green); text-decoration: none; }
+  .lang { background: transparent; border: 1px solid var(--border); color: var(--green); font: 500 12px "JetBrains Mono", monospace; border-radius: 6px; padding: 2px 8px; cursor: pointer; }
+  .lang:hover { border-color: var(--green); }
+
+  .body { padding: 28px 28px 36px; }
+  section { margin-bottom: 36px; scroll-margin-top: 60px; }
+  .cmd { color: var(--text); margin-bottom: 10px; word-break: break-word; }
+  .cmd .user { color: var(--green); }
+  .cmd .path { color: var(--cyan); }
+  .cmd .sym { color: var(--muted); }
+  .out { padding-left: 2px; color: var(--text); }
+  .comment { color: var(--muted); }
+
+  .hero-name { font-size: clamp(26px, 6vw, 44px); font-weight: 700; color: var(--green); line-height: 1.15; margin: 6px 0 10px; letter-spacing: -0.02em; }
+  .typed::after { content: "▋"; color: var(--green); animation: blink 1s steps(1) infinite; margin-left: 2px; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .kv { display: grid; grid-template-columns: 130px 1fr; gap: 2px 16px; }
+  .kv dt { color: var(--purple); }
+
+  .now li { list-style: none; padding-left: 20px; position: relative; }
+  .now li::before { content: "→"; position: absolute; left: 0; color: var(--green); }
+
+  .ls { display: grid; gap: 14px; }
+  .proj { border: 1px dashed var(--border); border-radius: 8px; padding: 14px 16px; transition: border-color .15s, background .15s; }
+  .proj:hover { border-color: var(--green); background: rgba(57,217,138,.04); }
+  .proj .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; }
+  .proj .perm { color: var(--muted); font-size: 13px; }
+  .proj .name { color: var(--cyan); font-weight: 700; }
+  .proj p { color: var(--text); margin: 6px 0 8px; opacity: .9; }
+  .chip { display: inline-block; font-size: 12px; color: var(--yellow); margin-right: 10px; }
+  .chip::before { content: "#"; color: var(--muted); }
+  .status { font-size: 12px; color: var(--pink); }
+
+  .json { white-space: pre-wrap; }
+  .json .k { color: var(--purple); } .json .s { color: var(--yellow); } .json .p { color: var(--muted); }
+
+  .links a { display: inline-block; margin-right: 18px; }
+  .links a::before { content: "[ "; color: var(--muted); }
+  .links a::after { content: " ]"; color: var(--muted); }
+
+  .prompt-end .cursor { display: inline-block; width: 9px; height: 18px; background: var(--green); vertical-align: -3px; animation: blink 1s steps(1) infinite; }
+  footer { max-width: 880px; margin: 16px auto 0; color: var(--muted); font-size: 12px; text-align: center; }
+
+  [data-pt] { display: none; }
+  html[lang="pt-BR"] [data-en] { display: none; }
+  html[lang="pt-BR"] [data-pt] { display: revert; }
+
+  @media (max-width: 640px) {
+    body { padding: 0 0 32px; }
+    .term { border-radius: 0; border-left: 0; border-right: 0; }
+    .bar nav, .bar .title { display: none; }
+    .bar { justify-content: flex-start; }
+    .bar .spacer { flex: 1; }
+    .body { padding: 20px 16px 28px; }
+    .kv { grid-template-columns: 1fr; }
+    .kv dd { margin-bottom: 6px; }
+    .json { white-space: pre; overflow-x: auto; font-size: 12.5px; }
+  }
+  @media (min-width: 641px) { .bar .spacer { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .typed::after, .cursor { animation: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="term">
+  <div class="bar">
+    <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+    <span class="title">carlos@dev: ~</span>
+    <span class="spacer"></span>
+    <nav>
+      <a href="#about">about</a><a href="#projects">projects</a><a href="#stack">stack</a><a href="#contact">contact</a>
+    </nav>
+    <button class="lang" id="lang" aria-label="Switch language">PT</button>
+  </div>
+
+  <main class="body">
+    <section id="top">
+      <div class="cmd"><span class="user">carlos@dev</span><span class="sym">:</span><span class="path">~</span><span class="sym">$</span> whoami</div>
+      <div class="out">
+        <div class="hero-name">Carlos Gabriel de Morais Leal</div>
+        <div><span class="typed" id="typed" data-en-text="Backend-focused Software Developer" data-pt-text="Desenvolvedor de Software com foco em Backend">Backend-focused Software Developer</span></div>
+        <p class="comment" style="margin-top:10px">
+          <span data-en># TypeScript · Node.js · Fastify · PostgreSQL — Boa Vista, Brazil</span>
+          <span data-pt># TypeScript · Node.js · Fastify · PostgreSQL — Boa Vista, Brasil</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="cmd"><span class="user">carlos@dev</span><span class="sym">:</span><span class="path">~</span><span class="sym">$</span> cat about.md</div>
+      <div class="out">
+        <p data-en>Backend developer from Brazil. I like designing maintainable APIs, organizing business rules clearly and building practical products that solve real problems.</p>
+        <p data-pt>Desenvolvedor backend do Brasil. Gosto de projetar APIs sustentáveis, organizar regras de negócio com clareza e construir produtos práticos que resolvem problemas reais.</p>
+        <p class="comment" style="margin:14px 0 6px"><span data-en>## Currently</span><span data-pt>## No momento</span></p>
+        <ul class="now">
+          <li><span data-en>Studying Systems Analysis and Development</span><span data-pt>Cursando Análise e Desenvolvimento de Sistemas</span></li>
+          <li><span data-en>Building <strong>Kairus</strong>, a personal finance and project management platform</span><span data-pt>Desenvolvendo o <strong>Kairus</strong>, plataforma de finanças pessoais e gestão de projetos</span></li>
+          <li><span data-en>Deepening backend architecture and automated testing skills</span><span data-pt>Aprofundando arquitetura backend e testes automatizados</span></li>
+          <li><span data-en>Open to international opportunities</span><span data-pt>Aberto a oportunidades internacionais</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="cmd"><span class="user">carlos@dev</span><span class="sym">:</span><span class="path">~</span><span class="sym">$</span> ls -l ./projects</div>
+      <div class="out ls">
+        <div class="proj">
+          <div class="head"><span><span class="perm">drwx------ </span><span class="name">kairus/</span></span><span class="status"><span data-en>● in development · private</span><span data-pt>● em desenvolvimento · privado</span></span></div>
+          <p data-en>An original personal finance and project management platform. Source stays private while the product is being built.</p>
+          <p data-pt>Plataforma original de finanças pessoais e gestão de projetos. O código é privado enquanto o produto está em construção.</p>
+          <span class="chip">typescript</span><span class="chip">fastify</span><span class="chip">postgresql</span>
+        </div>
+        <div class="proj">
+          <div class="head"><span><span class="perm">drwxr-xr-x </span><a class="name" href="https://github.com/carlosdevj/gallery-plus" target="_blank" rel="noopener">gallery-plus/</a></span><a href="https://github.com/carlosdevj/gallery-plus" target="_blank" rel="noopener">→ github</a></div>
+          <p data-en>A full-stack image gallery built during my Rocketseat studies.</p>
+          <p data-pt>Galeria de imagens full-stack desenvolvida nos meus estudos na Rocketseat.</p>
+          <span class="chip">react</span><span class="chip">typescript</span><span class="chip">fastify</span>
+        </div>
+        <div class="proj">
+          <div class="head"><span><span class="perm">drwxr-xr-x </span><a class="name" href="https://github.com/carlosdevj/bookstore-api" target="_blank" rel="noopener">bookstore-api/</a></span><a href="https://github.com/carlosdevj/bookstore-api" target="_blank" rel="noopener">→ github</a></div>
+          <p data-en>A REST API for books and authors built during my Alura backend studies.</p>
+          <p data-pt>API REST de livros e autores desenvolvida nos meus estudos de backend na Alura.</p>
+          <span class="chip">nodejs</span><span class="chip">express</span><span class="chip">mongodb</span><span class="chip">mongoose</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="cmd"><span class="user">carlos@dev</span><span class="sym">:</span><span class="path">~</span><span class="sym">$</span> cat stack.json</div>
+<div class="out json"><span class="p">{</span>
+  <span class="k">"backend"</span><span class="p">:</span>   <span class="p">[</span><span class="s">"TypeScript"</span><span class="p">,</span> <span class="s">"Node.js"</span><span class="p">,</span> <span class="s">"Fastify"</span><span class="p">,</span> <span class="s">"Express"</span><span class="p">],</span>
+  <span class="k">"databases"</span><span class="p">:</span> <span class="p">[</span><span class="s">"PostgreSQL"</span><span class="p">,</span> <span class="s">"MongoDB"</span><span class="p">],</span>
+  <span class="k">"frontend"</span><span class="p">:</span>  <span class="p">[</span><span class="s">"React"</span><span class="p">,</span> <span class="s">"Tailwind CSS"</span><span class="p">],</span>
+  <span class="k">"tools"</span><span class="p">:</span>     <span class="p">[</span><span class="s">"Git"</span><span class="p">,</span> <span class="s">"GitHub"</span><span class="p">,</span> <span class="s">"Drizzle ORM"</span><span class="p">,</span> <span class="s">"Zod"</span><span class="p">]</span>
+<span class="p">}</span></div>
+    </section>
+
+    <section id="contact">
+      <div class="cmd"><span class="user">carlos@dev</span><span class="sym">:</span><span class="path">~</span><span class="sym">$</span> contact --all</div>
+      <div class="out">
+        <p class="comment" style="margin-bottom:8px"><span data-en># Open to new opportunities and collaborations.</span><span data-pt># Aberto a novas oportunidades e colaborações.</span></p>
+        <dl class="kv">
+          <dt>email</dt><dd><a href="mailto:carlos.gabrieldevj@gmail.com">carlos.gabrieldevj@gmail.com</a></dd>
+          <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/carlos-gabriel-de-morais-leal-460447359/" target="_blank" rel="noopener">in/carlos-gabriel-de-morais-leal</a></dd>
+          <dt>github</dt><dd><a href="https://github.com/carlosdevj" target="_blank" rel="noopener">github.com/carlosdevj</a></dd>
+          <dt><span data-en>location</span><span data-pt>local</span></dt><dd>Boa Vista, Brazil</dd>
+        </dl>
+      </div>
+    </section>
+
+    <div class="cmd prompt-end"><span class="user">carlos@dev</span><span class="sym">:</span><span class="path">~</span><span class="sym">$</span> <span class="cursor"></span></div>
+  </main>
+</div>
+<footer>© <span id="year">2026</span> Carlos Gabriel de Morais Leal</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('lang');
+    var typed = document.getElementById('typed');
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var timer;
+    function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+    function type(text) {
+      clearInterval(timer);
+      if (reduce) { typed.textContent = text; return; }
+      var i = 0; typed.textContent = '';
+      timer = setInterval(function () {
+        typed.textContent = text.slice(0, ++i);
+        if (i >= text.length) clearInterval(timer);
+      }, 45);
+    }
+    function apply(l) {
+      root.lang = l === 'pt' ? 'pt-BR' : 'en';
+      btn.textContent = l === 'pt' ? 'EN' : 'PT';
+      type(typed.getAttribute(l === 'pt' ? 'data-pt-text' : 'data-en-text'));
+    }
+    var lang = get('lang') || ((navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
+    apply(lang);
+    btn.addEventListener('click', function () { lang = lang === 'pt' ? 'en' : 'pt'; set('lang', lang); apply(lang); });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>

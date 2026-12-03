@@ -2,6 +2,8 @@
 
 ### Backend-focused Software Developer
 
+🌐 **Portfolio:** [carlosdevj.github.io/carlosdevj](https://carlosdevj.github.io/carlosdevj/)
+
 Backend developer from Brazil working primarily with **TypeScript, Node.js, Fastify and PostgreSQL**.
 
 I am interested in designing maintainable APIs, organizing business rules and building practical products that solve real problems.
