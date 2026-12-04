@@ -26,7 +26,7 @@ Workplace health and safety inspection platform featuring digital checklists, ph
 
 ### Kairus
 *In testing · 2026 to present · Own product & academic project · Web & Mobile*  
-Personal finance platform (`kairus.com.br`) for tracking income, expenses, accounts, credit cards, debts, recurring bills, and goals. My scope covers Web Full Stack, architecture, APIs, PostgreSQL schema, business rules, and testing (Mobile app built with React Native & Expo by Eric Freitas Sampaio).  
+Personal finance platform for tracking income, expenses, accounts, credit cards, debts, recurring bills, and goals. My scope covers Web Full Stack, architecture, APIs, PostgreSQL schema, business rules, and testing (Mobile app built with React Native & Expo by Eric Freitas Sampaio).  
 `TypeScript` · `Node.js` · `Fastify` · `React` · `TanStack Start` · `PostgreSQL` · `Drizzle ORM` · `Tailwind CSS` · `Docker`  
 *(Private repository)*
 
